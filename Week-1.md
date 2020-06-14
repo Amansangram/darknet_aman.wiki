@@ -11,9 +11,9 @@ The project sprint went well. Now the next step is to complete the next mile sto
 
 ## Thursday(21/05/2020)
 There was a project help class, a 15 min session for asking questions and discussing the project. Preparing for Peer teaching that is to be held on 26/05/2020. The topics I choose to cover are:
-### 1. TSR- Traffic Sign Recognition
-### 2. Traffic Sign Detection using CNN
-### 3. YOLO object detector
+*  TSR- Traffic Sign Recognition
+*  Traffic Sign Detection using CNN
+*  YOLO object detector
 
 ## Sturday(23/05/2020)
 ### 1. TSR- Traffic Sign Recognition
