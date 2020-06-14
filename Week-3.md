@@ -14,3 +14,5 @@
 * Bounding boxes subscriber
 
 `self.bounding_boxes = rospy.Subscriber('/darknet_ros/bounding_boxes', BoundingBoxes, self.bb_callback)`
+
+* 
